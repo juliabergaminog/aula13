@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: B2B0E8;
+    padding: 20px;
+}
+#container{
+    max-width: 650px;
+    background-color: 7A85C1;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+#itemInput{
+    width: 400px;
+    padding: 5px 0;
+}
+#btn{
+    background-color: #d1a5de;
+    color: #fff;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+ 
+#resultado{
+    margin-top: 15px;
+    padding: 10px;
+    background-color: #e9ecef;
+    border-left: 5px solid #d1a5de;
+}
